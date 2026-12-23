@@ -8,7 +8,7 @@ Integrated M.S./Ph.D. student in Electronic Engineering at Hanyang University
 Information and Intelligence Systems Lab (IISL) · Advisor: Prof. Songnam Hong
 
 [![Website](https://img.shields.io/badge/Website-0B7C86?style=flat-square&logo=googlechrome&logoColor=white)](https://schoish.github.io/)
-[![CV](https://img.shields.io/badge/CV-193F73?style=flat-square&logo=readme&logoColor=white)](https://schoish.github.io/assets/Soohyun_Choi_CV.pdf?v=20261031)
+[![CV](https://img.shields.io/badge/CV-193F73?style=flat-square&logo=readme&logoColor=white)](https://schoish.github.io/assets/Soohyun_Choi_CV.pdf?v=20261223)
 [![Email](https://img.shields.io/badge/Email-C43D4D?style=flat-square&logo=gmail&logoColor=white)](mailto:petersun0221@hanyang.ac.kr)
 
 </div>
@@ -44,7 +44,7 @@ advantage-weighted policy extraction.
 
 | Project | Focus |
 |---|---|
-| [**PathBridger**](https://github.com/SChoish/PathBridger) | Subgoal bridges for long-horizon offline goal-conditioned RL · [arXiv](https://arxiv.org/abs/2608.29061) |
+| [**PathBridger**](https://github.com/SChoish/PathBridger) | **AAAI-27 (Oral)** · Subgoal bridges for long-horizon offline goal-conditioned RL · [arXiv](https://arxiv.org/abs/2608.29061) |
 | [**MPI**](https://github.com/SChoish/MPI) | Is One Step Enough for Offline Policy Improvement? · [arXiv v2](https://arxiv.org/abs/2609.03842v2) |
 | **RAPO** | Role-Adaptive Policy Optimization for Offline Reinforcement Learning · [arXiv](https://arxiv.org/abs/2609.40149) |
 
